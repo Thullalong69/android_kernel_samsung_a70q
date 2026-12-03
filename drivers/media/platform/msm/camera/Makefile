@@ -12,3 +12,7 @@ obj-$(CONFIG_SPECTRA_CAMERA) += cam_icp/
 obj-$(CONFIG_SPECTRA_CAMERA) += cam_jpeg/
 obj-$(CONFIG_SPECTRA_CAMERA) += cam_fd/
 obj-$(CONFIG_SPECTRA_CAMERA) += cam_lrme/
+
+subdir-ccflags-y += -Idrivers/media/platform/msm/camera/cam_req_mgr
+
+subdir-ccflags-y += -Idrivers/media/platform/msm/camera/cam_core
