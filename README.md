@@ -10,6 +10,8 @@ Built-in configuration includes ATH9K_HTC, RTL88XXAU, Bluetooth RFCOMM, CAN, CH3
 
 ## Build notes
 
+See [BUILDING.md](BUILDING.md) for the initial build recipe and toolchain details. A clean-clone reproducibility test is still pending.
+
 - Architecture: arm64
 - Defconfig: `arch/arm64/configs/a70q_nethunter_v8_defconfig`
 - Development toolchain: Android Clang 14.0.6 (r450784d)
